@@ -1,5 +1,4 @@
 // whole file add
-import React from "react"
 
 const CourseRow = ({ course }) => {
   
