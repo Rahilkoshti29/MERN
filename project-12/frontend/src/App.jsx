@@ -10,7 +10,7 @@ function App() {
       <MyNavbar />
 
       <div className="container mt-5">
-        <Outlet context={{ courses, setCourses }} />  //add
+        <Outlet context={{ courses, setCourses }} />    
       </div>
     </>
   );
