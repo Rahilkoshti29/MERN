@@ -5,8 +5,10 @@ import indexRoute from "./routes/indexRoute.js";
 import cors from "cors"; // for api integration 
 
 const PORT = process.env.PORT || 1200;
-connectDB();
+
 const app = express();
+connectDB(process.env.MONGO_URI)
+
 app.use(express.json());
 app.use(cors()); // for api integration 
 
