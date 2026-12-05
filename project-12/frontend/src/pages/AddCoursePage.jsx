@@ -68,9 +68,13 @@ const AddCoursePage = () => {
           value={form.duration} onChange={handleChange}
           className="form-control mb-2" required />
 
-        <input type="text" name="fees" placeholder="Fees"
+        {/* <input type="text" name="fees" placeholder="Fees"
           value={form.fees} onChange={handleChange}
-          className="form-control mb-2" required />
+          className="form-control mb-2" required /> */}
+        <input type="number" name="fees" placeholder="Fees"
+        value={form.fees} onChange={handleChange}
+        className="form-control mb-2" required />
+          
 
         <button type="submit" className="btn btn-primary">
           Add Course
