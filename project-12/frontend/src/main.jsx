@@ -7,7 +7,7 @@ import { createBrowserRouter, RouterProvider } from "react-router" //add
 import HomePage from "./pages/HomePage.jsx" //add
 import AddCoursePage from "./pages/AddCoursePage.jsx" //add
 import ViewCoursesPage from "./pages/ViewCoursesPage.jsx" //add
-
+import PageNotFound from "./pages/PageNotFound.jsx" //add
 
 const myroutes = createBrowserRouter([
   {
@@ -19,12 +19,11 @@ const myroutes = createBrowserRouter([
       { path: "view", element: <ViewCoursesPage /> },
      
     ],
-  }
-  //,
-  // {
-  //   path: "*",
-  //   element: <PageNotFound />,
-  // },
+  },
+  {
+    path: "*",
+    element: <PageNotFound />,
+  },
 ])
 
 createRoot(document.getElementById("root")).render(
