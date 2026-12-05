@@ -1,3 +1,4 @@
+// whole add
 import React from "react";
 
 const HomePage = () => {
