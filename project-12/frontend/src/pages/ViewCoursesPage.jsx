@@ -13,7 +13,7 @@ const ViewCoursesPage = () => {
             .then((res) => setCourses(res.data))
             .catch((error) => console.log(error))
     }, [])
-    
+
     return (
         <div>
             <h2>All Courses</h2>
@@ -29,10 +29,8 @@ const ViewCoursesPage = () => {
                     </tr>
                 </thead>
                 <tbody>
-                    {courses.length > 0 ? (
-                        courses.map((course) => (
-                            <CourseRow key={course._id} course={course} />
-                        ))
+                    {courses.length > 0 ? (courses.map((course) => 
+                    (<CourseRow key={course._id} course={course} />))
                     ) : (
                         <tr>
                             <td colSpan="6">No courses found</td>

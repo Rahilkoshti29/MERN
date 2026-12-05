@@ -9,10 +9,10 @@ import {
 
 const router = express.Router()
 
-router.post("/courses", addCourse)
-router.get("/courses", getCourses)
-router.get("/courses/:id", getCourseById)
-router.put("/courses/:id", updateCourse)
-router.delete("/courses/:id", deleteCourse)
+router.post("/courses", addCourse) //add
+router.get("/courses", getCourses) //add
+router.get("/courses/:id", getCourseById) //add
+router.put("/courses/:id", updateCourse)  //add
+router.delete("/courses/:id", deleteCourse) //add
 
 export default router
