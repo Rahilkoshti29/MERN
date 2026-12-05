@@ -1,5 +1,5 @@
 // whole add
-import React from "react";
+import React from "react"
 
 const HomePage = () => {
   return (
@@ -10,6 +10,7 @@ const HomePage = () => {
         and update the duration or fees of a course.
       </p>
     </div>
-  );
-};
+  )
+}
+
 export default HomePage;

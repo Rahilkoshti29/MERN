@@ -2,13 +2,18 @@
 import React, { useState, useEffect } from 'react'
 import axios from 'axios'
 import CourseRow from '../components/CourseRow'
+
+
 const ViewCoursesPage = () => {
+
     const [courses, setCourses] = useState([])
+
     useEffect(() => {
         axios.get("http://localhost:3000/courses")
             .then((res) => setCourses(res.data))
             .catch((error) => console.log(error))
     }, [])
+    
     return (
         <div>
             <h2>All Courses</h2>

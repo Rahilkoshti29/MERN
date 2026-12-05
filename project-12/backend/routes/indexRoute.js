@@ -1,18 +1,18 @@
-import express from "express";
+import express from "express"
 import {
-  
   addCourse,
   getCourses,
   getCourseById,
   updateCourse,
   deleteCourse,
-} from "../controller/indexController.js";
+} from "../controller/indexController.js"
 
-const router = express.Router();
+const router = express.Router()
 
-router.post("/courses", addCourse);
-router.get("/courses", getCourses);
-router.get("/courses/:id", getCourseById);
-router.put("/courses/:id", updateCourse);
-router.delete("/courses/:id", deleteCourse);
-export default router;
+router.post("/courses", addCourse)
+router.get("/courses", getCourses)
+router.get("/courses/:id", getCourseById)
+router.put("/courses/:id", updateCourse)
+router.delete("/courses/:id", deleteCourse)
+
+export default router

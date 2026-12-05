@@ -1,7 +1,7 @@
 // whole add
-import React, { useState } from "react";
-import { useNavigate } from "react-router";
-import axios from "axios";
+import React, { useState } from "react"
+import { useNavigate } from "react-router"
+import axios from "axios"
 
 const emptyForm = {
   courseId: "",
@@ -9,30 +9,43 @@ const emptyForm = {
   instructor: "",
   duration: "",
   fees: "",
-};
+}
 
 const AddCoursePage = () => {
-  const [form, setForm] = useState(emptyForm);
-  const navigate = useNavigate();
+  const [form, setForm] = useState(emptyForm)
+  const navigate = useNavigate()
 
   const handleChange = (e) => {
-    setForm({ ...form, [e.target.name]: e.target.value });
-  };
+    setForm({ ...form, [e.target.name]: e.target.value })
+  }
+
+  // if any integer value is in database then use this
+
+  // const handleSubmit = (e) => {
+  //   e.preventDefault()
+
+  //   const newCourse = {
+  //     ...form,
+  //     fees: Number(form.fees),
+  //   }
+
+  //   axios.post("http://localhost:3000/courses", newCourse)
+  //     .then(() => {
+  //       navigate("/view");
+  //     })
+  //     .catch((error) => console.log(error));
+  // }
+
 
   const handleSubmit = (e) => {
-    e.preventDefault();
+    e.preventDefault()
 
-    const newCourse = {
-      ...form,
-      fees: Number(form.fees),
-    };
-
-    axios.post("http://localhost:3000/courses", newCourse)
+    axios.post("http://localhost:3000/courses", form)
       .then(() => {
         navigate("/view");
       })
-      .catch((error) => console.log(error));
-  };
+      .catch((error) => console.log(error))
+  }
 
   return (
     <div>
@@ -55,7 +68,7 @@ const AddCoursePage = () => {
           value={form.duration} onChange={handleChange}
           className="form-control mb-2" required />
 
-        <input type="number" name="fees" placeholder="Fees"
+        <input type="text" name="fees" placeholder="Fees"
           value={form.fees} onChange={handleChange}
           className="form-control mb-2" required />
 
@@ -64,7 +77,7 @@ const AddCoursePage = () => {
         </button>
       </form>
     </div>
-  );
-};
+  )
+}
 
 export default AddCoursePage;

@@ -1,9 +1,9 @@
-import { useState } from "react"; //add
-import { Outlet } from "react-router";  //add
-import MyNavbar from "./components/MyNavbar";
+import { useState } from "react" //add
+import { Outlet } from "react-router"  //add
+import MyNavbar from "./components/MyNavbar"
 
 function App() {
-  const [courses, setCourses] = useState([]);   //add
+  const [courses, setCourses] = useState([])   //add
 
   return (
     <>
@@ -13,7 +13,7 @@ function App() {
       <Outlet context={{ courses, setCourses }} />    
       </div>
     </>
-  );
+  )
 }
 
 export default App;

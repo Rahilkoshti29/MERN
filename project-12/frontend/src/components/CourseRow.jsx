@@ -1,5 +1,5 @@
 // whole file add
-import React from "react";
+import React from "react"
 
 const CourseRow = ({ course }) => {
   
@@ -11,7 +11,7 @@ const CourseRow = ({ course }) => {
       <td>{course.duration}</td>
       <td>{course.fees}</td>
     </tr>
-  );
-};
+  )
+}
 
 export default CourseRow;
