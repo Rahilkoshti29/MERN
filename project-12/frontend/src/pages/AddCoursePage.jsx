@@ -19,33 +19,25 @@ const AddCoursePage = () => {
     setForm({ ...form, [e.target.name]: e.target.value })
   }
 
+  const handleSubmit = (e) => {
+    e.preventDefault()
+
+    axios.post("http://localhost:3000/courses", form)
+      .then(() => navigate("/view"))
+      .catch((error) => console.log(error))
+  }
+
   // if any integer value is in database then use this
 
   // const handleSubmit = (e) => {
   //   e.preventDefault()
 
-  //   const newCourse = {
-  //     ...form,
-  //     fees: Number(form.fees),
-  //   }
+  //   const newCourse = {...form, fees: Number(form.fees)}
 
   //   axios.post("http://localhost:3000/courses", newCourse)
-  //     .then(() => {
-  //       navigate("/view");
-  //     })
-  //     .catch((error) => console.log(error));
+  //     .then(() => navigate("/view"))
+  //     .catch((error) => console.log(error))
   // }
-
-
-  const handleSubmit = (e) => {
-    e.preventDefault()
-
-    axios.post("http://localhost:3000/courses", form)
-      .then(() => {
-        navigate("/view");
-      })
-      .catch((error) => console.log(error))
-  }
 
   return (
     <div>
