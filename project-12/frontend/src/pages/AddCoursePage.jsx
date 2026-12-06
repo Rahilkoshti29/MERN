@@ -76,4 +76,4 @@ const AddCoursePage = () => {
   )
 }
 
-export default AddCoursePage;
+export default AddCoursePage
