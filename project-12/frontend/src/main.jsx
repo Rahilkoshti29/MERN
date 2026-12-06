@@ -8,6 +8,9 @@ import HomePage from "./pages/HomePage.jsx" //add
 import AddCoursePage from "./pages/AddCoursePage.jsx" //add
 import ViewCoursesPage from "./pages/ViewCoursesPage.jsx" //add
 import PageNotFound from "./pages/PageNotFound.jsx" //add
+import EditCoursesPage from "./pages/EditCoursesPage.jsx"
+import ViewCourses from "./pages/ViewCourses.jsx"
+
 
 const myroutes = createBrowserRouter([
   {
@@ -16,8 +19,9 @@ const myroutes = createBrowserRouter([
     children: [
       { index: true, element: <HomePage /> },
       { path: "add", element: <AddCoursePage /> },
-      { path: "view", element: <ViewCoursesPage /> },
-     
+     // { path: "view", element: <ViewCoursesPage /> },
+      { path: "view", element: <ViewCourses/> },
+      { path: "edit/:id", element: <EditCoursesPage /> },
     ],
   },
   {

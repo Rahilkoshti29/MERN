@@ -1,4 +1,4 @@
-// whole add
+ // whole add
 import React, { useState, useEffect } from 'react'
 import axios from 'axios'
 import CourseRow from '../components/CourseRow'
@@ -17,7 +17,7 @@ const ViewCoursesPage = () => {
     return (
         <div>
             <h2>All Courses</h2>
-            <table border="1" cellPadding="10">
+            <table className="table table-bordered">
                 <thead>
                     <tr>
                         <th>Course ID</th>
@@ -25,16 +25,19 @@ const ViewCoursesPage = () => {
                         <th>Instructor</th>
                         <th>Duration</th>
                         <th>Fees</th>
-                      
+                         <th>Action</th>
                     </tr>
                 </thead>
                 <tbody>
-                    {courses.length > 0 ? (courses.map((course) => 
-                    (<CourseRow key={course._id} course={course} />))
+                     {courses.length > 0 ? (
+                        courses.map((course) => (
+                            <CourseRow
+                                key={course._id}
+                                course={course}
+                            />
+                        ))
                     ) : (
-                        <tr>
-                            <td colSpan="6">No courses found</td>
-                        </tr>
+                        <tr><td colSpan="6">No Courses Found</td></tr>
                     )}
                 </tbody>
             </table>
