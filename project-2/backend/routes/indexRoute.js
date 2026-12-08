@@ -1,11 +1,12 @@
 import express from "express"
 
 import {
- dummy,
- addRoom,
- getRooms,
- bookRoom
+    dummy,
+    addRoom,
+    getRooms,
+    bookRoom
 } from "../controller/indexController.js"
+
 const router = express.Router()
 router.get("/", dummy)
 router.post("/rooms", addRoom)

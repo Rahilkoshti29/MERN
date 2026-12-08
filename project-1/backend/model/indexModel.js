@@ -8,5 +8,5 @@ const courseSchema = new mongoose.Schema({
   duration: { type: String, required: true },
   fees: { type: Number, required: true },
 });
-const Course = mongoose.model("Course", courseSchema, "courses");
+const Course = mongoose.model("Course", courseSchema);
 export default Course;

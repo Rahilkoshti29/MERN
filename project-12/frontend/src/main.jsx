@@ -19,8 +19,8 @@ const myroutes = createBrowserRouter([
     children: [
       { index: true, element: <HomePage /> },
       { path: "add", element: <AddCoursePage /> },
-     // { path: "view", element: <ViewCoursesPage /> },
-      { path: "view", element: <ViewCourses/> },
+      { path: "view", element: <ViewCoursesPage /> },
+     // { path: "view", element: <ViewCourses/> },
       { path: "edit/:id", element: <EditCoursesPage /> },
     ],
   },

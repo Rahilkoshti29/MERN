@@ -2,13 +2,13 @@ import express from "express";
 import "dotenv/config";
 import connectDB from "./config/dbconfig.js";
 import indexRoute from "./routes/indexRoute.js";
-import cors from "cors";
+import cors from "cors"; // for api integration 
 
 const PORT = process.env.PORT || 1200;
 connectDB();
 const app = express();
 app.use(express.json());
-app.use(cors());
+app.use(cors()); // for api integration 
 
 app.use("/", indexRoute);
 app.listen(PORT, () =>

@@ -3,9 +3,10 @@ import { useNavigate, useParams } from "react-router";
 import axios from "axios";
 
 const EditCoursePage = () => {
-  const { id } = useParams();
-  const navigate = useNavigate();
+  const { id } = useParams()
+  const navigate = useNavigate()
   const [form, setForm] = useState({ duration: "", fees: "" });
+  
   useEffect(() => {
     axios
       .get("http://localhost:3000/courses")
@@ -14,10 +15,12 @@ const EditCoursePage = () => {
         if (course) setForm({ duration: course.duration, fees: course.fees });
       })
       .catch((error) => console.log(error));
-  }, [id]);
+  }, [id])
+
   const handleChange = (e) => {
     setForm({ ...form, [e.target.name]: e.target.value });
-  };
+  }
+  
   const handleSubmit = (e) => {
     e.preventDefault();
     axios
@@ -27,7 +30,8 @@ const EditCoursePage = () => {
       })
       .then(() => navigate("/view"))
       .catch((error) => console.log(error));
-  };
+  }
+  
   return (
     <div>
       <h2>Edit Course</h2>
